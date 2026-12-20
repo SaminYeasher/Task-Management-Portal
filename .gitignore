@@ -4,4 +4,3 @@ dist/
 *.sqlite
 .DS_Store
 Thumbs.db
-config.bat
